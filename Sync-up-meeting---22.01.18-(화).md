@@ -7,19 +7,23 @@
 ***
 
 1. :speech_balloon: sync up meeting 포멧 :speech_balloon:
+    > 오늘 처음 실제로 해보니 5명 기준 15분 정도면 충분하다.
     - [ To do, Doing, Done ] 공유
     - 본인의 상태/상황 공유
     - 할당한 작업이 얼마나 오래 걸릴 지 공유
     - 작업 중 생긴 이슈나 고민 공유
 
-2. 오늘 처음 실제로 해보니 5명 기준 15분 정도면 충분하다.
-
-3. 🚀 **TODO** 🚀 
+2. 🚀 **TODO** 🚀 
     - 성빈: 도메인 이벤트 문서 공유, 도메인 이벤트에 필요한 인프라 도입 및 테스트 코드로 예제 작성
     - 현식: Course 리팩토링 마무리하고, 기존 PR에 대해 달렸던 논의는 새 이슈로 분할
     - 지원: Coruse API put, delete 붙이고, 이후 Exam CRUD api 연결할 예정
     - 좌홍: (아직 작업을 할당하지 않음)
     - 한길: (아직 작업을 할당하지 않음)
+
+3. :fire: **DONE** :fire: 
+    - 성빈: HTTPS, CORS 이슈 해결
+    - 현식: Course 리팩토링 - Student -> ExamTaker
+    - 지원: Coruse get, post API 연결 완료
 
 4. :speak_no_evil: 어려운 상황 :speak_no_evil:
     - 현식: 5주간의 직무 부트캠프를 이번에 시작. 프론트엔드 작업의 로드에 고생 중 =(
